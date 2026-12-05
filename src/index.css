@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-gradient-blusync {
+    @apply bg-gradient-to-r from-cyan-400 via-blue-500 to-violet-500 bg-clip-text text-transparent;
+  }
+  .bg-gradient-blusync {
+    @apply bg-gradient-to-r from-blue-600 via-cyan-500 to-violet-600;
+  }
+  .glass-card {
+    @apply bg-[#0D1528]/80 backdrop-blur-md border border-slate-800/80;
+  }
+}
